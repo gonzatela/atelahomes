@@ -1,5 +1,82 @@
 window.propertyCatalog = [
   {
+  "slug": "atico-calle-alcala-125",
+  "status": "archived",
+  "closedStatus": "sold",
+  "location": "Calle Alcalá · Barrio de Salamanca · Madrid",
+  "title": {
+    "es": "Calle Alcalá",
+    "en": "Calle Alcalá"
+  },
+  "price": {
+    "es": "1.185.000 €",
+    "en": "€1,185,000"
+  },
+  "priceValue": 1185000,
+  "facts": {
+    "es": [
+      "120 m² construidos",
+      "92 m² según Catastro",
+      "2 habitaciones",
+      "2 baños",
+      "Terraza",
+      "6.ª planta exterior",
+      "Con ascensor"
+    ],
+    "en": [
+      "120 m² built area",
+      "92 m² according to the Cadastre",
+      "2 bedrooms",
+      "2 bathrooms",
+      "Terrace",
+      "6th floor, exterior",
+      "Lift"
+    ]
+  },
+  "description": {
+    "es": "Ático con terraza en la calle Alcalá, en el barrio de Salamanca, Madrid. La vivienda se sitúa en una sexta planta exterior con ascensor y cuenta con 120 m² construidos y 92 m² según Catastro. Dispone de dos habitaciones, dos baños y armarios empotrados. Sus espacios abuhardillados y ventanas de cubierta aportan carácter y luz natural, mientras que la terraza ofrece un espacio al aire libre sobre los tejados de Madrid. Vivienda de segunda mano en buen estado, con calefacción individual de gas natural y aire acondicionado.",
+    "en": "Penthouse with a terrace at Calle Alcalá, in Madrid’s Salamanca district. Situated on the sixth floor with a lift and an exterior outlook, the home offers 120 m² of built area and 92 m² according to the Cadastre. It has two bedrooms, two bathrooms and built-in wardrobes. Sloping ceilings and roof windows bring character and natural light, while the terrace provides an outdoor space above Madrid’s rooftops. A resale property in good condition, with individual natural gas heating and air conditioning."
+  },
+  "technicalDetails": {
+    "title": {
+      "es": "Características de la vivienda",
+      "en": "Property features"
+    },
+    "facts": {
+      "es": [
+        "Ático de segunda mano en buen estado",
+        "Armarios empotrados",
+        "Calefacción individual de gas natural",
+        "Aire acondicionado"
+      ],
+      "en": [
+        "Resale penthouse in good condition",
+        "Built-in wardrobes",
+        "Individual natural gas heating",
+        "Air conditioning"
+      ]
+    }
+  },
+  "locationDescription": {
+    "es": "En la calle Alcalá, en el barrio de Salamanca, Madrid.",
+    "en": "At Calle Alcalá, in Madrid’s Salamanca district."
+  },
+  "mapQuery": "Calle de Alcalá, Madrid",
+  "images": [
+    "/assets/properties/atico-calle-alcala-125/01-terraza.jpeg",
+    "/assets/properties/atico-calle-alcala-125/02-salon.jpeg",
+    "/assets/properties/atico-calle-alcala-125/03-dormitorio-principal.jpeg",
+    "/assets/properties/atico-calle-alcala-125/04-dormitorio.jpeg",
+    "/assets/properties/atico-calle-alcala-125/05-cocina.jpeg",
+    "/assets/properties/atico-calle-alcala-125/06-bano-ducha.jpeg",
+    "/assets/properties/atico-calle-alcala-125/07-bano-doble-lavabo.jpeg",
+    "/assets/properties/atico-calle-alcala-125/08-escalera-interior.jpeg",
+    "/assets/properties/atico-calle-alcala-125/09-escalera-detalle.jpeg",
+    "/assets/properties/atico-calle-alcala-125/10-vistas.jpeg",
+    "/assets/properties/atico-calle-alcala-125/11-escalera-edificio.jpeg"
+  ]
+},
+  {
   "slug": "avenida-de-baviera-parque-de-las-avenidas",
   "status": "sale",
   "location": "Avenida de Baviera · Parque de las Avenidas · Madrid",
@@ -379,12 +456,12 @@ window.propertyCatalog = [
     price: { es: "2.890.000 €", en: "€2,890,000" },
     priceValue: 2890000,
     facts: {
-      es: ["6.ª planta exterior", "225 m²", "4 dormitorios", "4 baños", "Reformado y amueblado"],
-      en: ["6th floor, exterior", "225 m²", "4 bedrooms", "4 bathrooms", "Renovated and furnished"]
+      es: ["6.ª planta exterior", "173 m²", "4 dormitorios", "4 baños", "Reformado y amueblado"],
+      en: ["6th floor, exterior", "173 m²", "4 bedrooms", "4 bathrooms", "Renovated and furnished"]
     },
     description: {
-      es: "Amplia vivienda exterior reformada y amueblada, con una distribución equilibrada en el barrio de Castellana. La superficie comercializada es de 225 m²: 173 m² de vivienda según catastro y 52 m² computados de zonas comunes. Las zonas comunes anexas suman 103 m² e incluyen lobby de entrada, plaza de garaje, trastero y tres ascensores; se computa solo la mitad, redondeada a 52 m².",
-      en: "A spacious renovated and furnished exterior home with a balanced layout in the Castellana neighbourhood. The marketed area is 225 m²: 173 m² of living space according to cadastral records and 52 m² counted from common areas. The attached common areas total 103 m² and include the entrance lobby, parking space, storage room and three lifts; only half is counted, rounded to 52 m²."
+      es: "Amplia vivienda exterior reformada y amueblada, con una distribución equilibrada en el barrio de Castellana. La vivienda tiene 173 m² según catastro. Cuenta con lobby de entrada, plaza de garaje, trastero y tres ascensores.",
+      en: "A spacious renovated and furnished exterior home with a balanced layout in the Castellana neighbourhood. The home measures 173 m² according to cadastral records. The building includes an entrance lobby, parking space, storage room and three lifts."
     },
     locationDescription: {
       es: "Una dirección tranquila en Castellana, dentro del barrio de Salamanca, próxima a Serrano y bien conectada con los principales ejes de la ciudad.",
@@ -394,13 +471,24 @@ window.propertyCatalog = [
     mapArea: "castellana",
     layout: "/assets/properties/castello-castellana/layout.jpg",
     images: [
-      ...[1, 2, 3, 4, 5].map((number) => `/assets/properties/castello-castellana/0${number}.avif`),
-      "https://cdn.prod.website-files.com/64b575bbd916d938a1d6a406/6867b14356c68c28370eea56_Castello--98-_-11.avif"
+      "/assets/properties/castello-castellana/foto-01.jpg",
+      "/assets/properties/castello-castellana/foto-02.jpg",
+      "/assets/properties/castello-castellana/foto-03.jpg",
+      "/assets/properties/castello-castellana/foto-04.jpg",
+      "/assets/properties/castello-castellana/foto-05.jpg",
+      "/assets/properties/castello-castellana/foto-06.jpg",
+      "/assets/properties/castello-castellana/foto-07.jpg",
+      "/assets/properties/castello-castellana/foto-08.jpg",
+      "/assets/properties/castello-castellana/foto-09.jpg",
+      "/assets/properties/castello-castellana/foto-10.jpg",
+      "/assets/properties/castello-castellana/foto-11.jpg",
+      "/assets/properties/castello-castellana/foto-12.jpg"
     ]
   },
   {
     slug: "serrano-con-hermanos-becquer",
-    status: "sale",
+    status: "archived",
+    closedStatus: "sold",
     location: "Serrano con Hermanos Bécquer · Castellana · Madrid",
     title: { es: "Serrano con Hermanos Bécquer", en: "Serrano con Hermanos Bécquer" },
     price: { es: "2.760.000 €", en: "€2,760,000" },
@@ -423,7 +511,8 @@ window.propertyCatalog = [
   },
   {
     slug: "conde-de-penalver-goya",
-    status: "sale",
+    status: "archived",
+    closedStatus: "sold",
     location: "Conde de Peñalver · Goya · Madrid",
     title: { es: "Conde de Peñalver", en: "Conde de Peñalver" },
     price: { es: "785.000 €", en: "€785,000" },
