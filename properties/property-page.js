@@ -171,6 +171,18 @@ function renderPropertyPage() {
   const locationContactLink = document.querySelector("[data-property-location-button]");
   locationContactLink.textContent = copy.ctaButton;
   locationContactLink.href = contactLink.href;
+
+  if (property.status === "archived" && property.closedStatus === "sold") {
+    const spanish = language === "es";
+    document.querySelector("[data-property-cta-title]").textContent = spanish
+      ? "Esta vivienda ya se ha vendido" : "This property has been sold";
+    document.querySelector("[data-property-cta-copy]").textContent = spanish
+      ? "Consulta otras propiedades disponibles en Madrid." : "Explore other available properties in Madrid.";
+    for (const link of [contactLink, locationContactLink]) {
+      link.textContent = spanish ? "Ver propiedades" : "View properties";
+      link.href = "../";
+    }
+  }
 }
 
 let lightboxIndex = 0;
